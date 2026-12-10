@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="text-center py-5 bg-white rounded shadow-sm mb-4">
+    <h1 class="display-4 fw-bold text-dark">Кофейня «Зерно»</h1>
+    <p class="lead text-muted mt-3">Лучший кофе в городе. Приготовлено с любовью.</p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="card text-white bg-primary h-100 shadow-sm border-0">
+            <div class="card-body text-center d-flex flex-column justify-content-center py-5">
+                <h2 class="display-3 fw-bold">{{ drinks_count }}</h2>
+                <h4 class="mt-2">Напитков в меню</h4>
+                <p class="mb-0 opacity-75">Выбирайте свой любимый вкус</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-4">
+        <div class="card text-white bg-success h-100 shadow-sm border-0">
+            <div class="card-body text-center d-flex flex-column justify-content-center py-5">
+                <h2 class="display-3 fw-bold"><i class="bi bi-cup-hot"></i></h2>
+                <h4 class="mt-2">Свежая обжарка</h4>
+                <p class="mb-0 opacity-75">Зерна привозят каждую неделю</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="text-center mt-2">
+    <a href="{% url 'menu:drink_list' %}" class="btn btn-dark btn-lg px-5 shadow-sm">Перейти в меню</a>
+</div>
+{% endblock %}

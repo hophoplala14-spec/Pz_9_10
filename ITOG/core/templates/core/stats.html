@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Статистика</h1>
+<p>Напитков: {{ drinks_count }}</p>
+<ul>{% for c in categories %}<li>{{ c.name }}</li>{% endfor %}</ul>
+{% endblock %}

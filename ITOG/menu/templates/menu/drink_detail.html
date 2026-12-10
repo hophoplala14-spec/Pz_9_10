@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>{{ drink.name }}</h1>
+<p>{{ drink.category.name }} · {{ drink.volume_ml }} мл · {{ drink.price }} ₽</p>
+<p>{{ drink.description }}</p>
+<a href="{% url 'menu:drink_update' drink.pk %}" class="btn btn-primary">Изменить</a>
+<a href="{% url 'menu:drink_delete' drink.pk %}" class="btn btn-danger">Удалить</a>
+{% endblock %}
